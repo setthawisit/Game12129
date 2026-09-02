@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+:root{--bg:#081329;--panel:#101f3c;--line:#29436b;--text:#eef7ff;--muted:#9eb4d4;--accent:#56e0ff;--gold:#ffd45a;--danger:#ff6d83}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% -10%,#214a78 0,#0b1733 45%,#050b18 100%);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+button{font:inherit}
+.app{width:min(1040px,100%);margin:auto;padding:18px 14px 32px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:12px}
+.eyebrow{margin:0;color:var(--accent);font-size:.72rem;font-weight:800;letter-spacing:.18em}
+h1{margin:3px 0 0;font-size:clamp(1.45rem,4vw,2.2rem)}
+.icon-btn,.control{border:1px solid var(--line);background:#102343;color:var(--text);border-radius:14px;cursor:pointer}
+.icon-btn{padding:9px 13px}
+.icon-btn.on{border-color:var(--accent);box-shadow:0 0 0 2px #56e0ff22}
+.hud{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:10px}
+.hud div{background:#0e1e39cc;border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+.hud span{display:block;color:var(--muted);font-size:.7rem}
+.hud strong{font-size:1rem}
+.game-shell{position:relative;overflow:hidden;border:2px solid #365580;border-radius:18px;background:#071329;box-shadow:0 18px 60px #0008}
+canvas{display:block;width:100%;aspect-ratio:16/9;image-rendering:auto;background:#122a4c}
+.overlay{position:absolute;inset:0;display:grid;place-items:center;background:#06102799;backdrop-filter:blur(3px);padding:18px}
+.overlay.hidden{display:none}
+.panel{width:min(480px,94%);background:#0d1c36ee;border:1px solid #4c6f9f;border-radius:20px;padding:26px;text-align:center;box-shadow:0 20px 70px #0009}
+.badge{display:inline-block;padding:5px 9px;border-radius:999px;background:#17375a;color:var(--accent);font-size:.7rem;font-weight:800;letter-spacing:.08em}
+.panel h2{margin:12px 0 7px;font-size:clamp(1.5rem,5vw,2.2rem)}
+.panel p{margin:0 auto 18px;color:#c3d2e8;line-height:1.6}
+.primary{border:0;border-radius:12px;padding:11px 22px;background:linear-gradient(135deg,#54e2ff,#77a8ff);color:#061329;font-weight:900;cursor:pointer}
+.controls{display:flex;justify-content:center;gap:10px;margin:12px 0}
+.control{width:62px;height:48px;font-weight:900}
+.howto{background:#0c1b34;border:1px solid var(--line);border-radius:16px;padding:15px 17px}
+.howto h2{font-size:1rem;margin:0 0 8px}
+.howto ul{margin:0;padding-left:20px;color:#c5d4e9;line-height:1.7}
+.note{margin:10px 0 0;color:#7890b2;font-size:.78rem}
+@media(max-width:620px){.app{padding:12px 9px 24px}.hud{grid-template-columns:repeat(3,1fr)}.hud div:nth-child(2){order:4}.hud div:nth-child(3){order:5}.controls{margin-top:9px}.control{width:72px;height:50px}.topbar{align-items:flex-start}}

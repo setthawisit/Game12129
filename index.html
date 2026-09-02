@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b1733">
+  <title>Prompt Sky Academy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">PROMPT SKY ACADEMY</p>
+        <h1>Sky Prompt Runner</h1>
+      </div>
+      <button id="musicBtn" class="icon-btn" aria-label="เปิดหรือปิดเพลง">♫ <span>Music</span></button>
+    </header>
+
+    <section class="hud" aria-label="สถานะเกม">
+      <div><span>คะแนน</span><strong id="score">0</strong></div>
+      <div><span>สถิติสูงสุด</span><strong id="best">0</strong></div>
+      <div><span>เวลา</span><strong id="time">0.0s</strong></div>
+      <div><span>พลัง</span><strong id="hp">♥♥♥</strong></div>
+      <div><span>เหรียญ</span><strong id="coins">0</strong></div>
+    </section>
+
+    <section class="game-shell">
+      <canvas id="game" aria-label="กระดานเกม"></canvas>
+      <div id="overlay" class="overlay">
+        <div class="panel">
+          <div class="badge">AI TRAINING RUN</div>
+          <h2 id="overlayTitle">พร้อมบินหรือยัง?</h2>
+          <p id="overlayText">เก็บ Context, Goal, Constraint และ Format เพื่อสร้าง Prompt ที่สมบูรณ์ หลีกเลี่ยง Bug Cloud ให้ดี</p>
+          <button id="startBtn" class="primary">เริ่มเกม</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="controls" aria-label="ปุ่มควบคุม">
+      <button id="upBtn" class="control">▲</button>
+      <button id="downBtn" class="control">▼</button>
+      <button id="pauseBtn" class="control">Ⅱ</button>
+    </div>
+
+    <section class="howto">
+      <h2>วิธีเล่น</h2>
+      <ul>
+        <li><b>↑ / ↓</b> หรือปุ่มบนจอ เพื่อบินขึ้นลง</li>
+        <li>เก็บ <b>Prompt Item</b> เพื่อเพิ่มคะแนนและเหรียญ</li>
+        <li>ชน <b>Bug Cloud</b> จะเสียพลัง 1 หน่วย</li>
+        <li>พลังหมด = จบเกม กด “เล่นใหม่” เพื่อเริ่มรอบถัดไป</li>
+        <li>กด <b>Space</b> เพื่อเริ่ม/พักเกม และ <b>M</b> เพื่อเปิด/ปิดเพลง</li>
+      </ul>
+      <p class="note">เกมนี้เป็นโปรเจกต์หน้าเดียว ใช้ HTML/CSS/JavaScript และไม่ต้องใช้ API key หรือฐานข้อมูล</p>
+    </section>
+  </main>
+
+  <!--
+    เพลง: ใส่ไฟล์เสียงที่คุณมีสิทธิ์ใช้งานไว้ใน assets/music/
+    แล้วแก้รายการ TRACKS ใน game.js ตามชื่อไฟล์จริง
+    เกมจะสุ่มเพลงและเปลี่ยนเพลงเมื่อจบเพลง
+  -->
+  <audio id="bgm" preload="auto"></audio>
+
+  <script src="game.js"></script>
+</body>
+</html>
