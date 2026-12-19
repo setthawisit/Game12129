@@ -14,13 +14,7 @@
 
 ## เพลง Background
 โค้ดรองรับเพลงแบบสุ่มจากรายการใน `TRACKS` ใน `game.js`
-แต่ **ไม่ได้บรรจุไฟล์เพลงของ NewJeans ใน repository นี้** เพราะเพลงดังกล่าวเป็นงานมีลิขสิทธิ์
-หากผู้จัดทำมีสิทธิ์ใช้งาน ให้ใส่ไฟล์ตามชื่อที่กำหนดไว้ใน `assets/music/`
 
-รายการที่เตรียมไว้:
-Attention, Hype Boy, Cookie, Hurt, Ditto, OMG, New Jeans,
-Super Shy, ETA, Cool With You, ASAP, Get Up, Zero,
-Be Who You Are, GODS, How Sweet, Bubble Gum, Supernatural, Right Now
 
 ## เสียง Effect
 เกมสร้างเสียงเก็บไอเท็มและเสียงโดน Bug ด้วย Web Audio API จึงไม่ต้องมีไฟล์เสียงหรือ API key
